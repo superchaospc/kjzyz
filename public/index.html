@@ -409,7 +409,8 @@ nav.scrolled { border-bottom-color: var(--line); }
   white-space: nowrap;
 }
 
-.hero-action-voice { white-space: normal; line-height: 1.35; text-align: center; text-wrap: balance; }
+.hero-action-voice { gap: 5px; white-space: normal; line-height: 1.35; text-align: left; }
+.hero-action-voice .voice-phrase { white-space: nowrap; }
 
 .hero-action:hover {
   transform: translateY(-2px);
@@ -885,7 +886,7 @@ footer {
     </a>
     <a href="gpt-sovits-guide.html" class="hero-action hero-action-voice">
       <span class="hero-action-logo"><img src="assets/logos/chatgpt.png" alt=""></span>
-      如何使用免费的 GPT-SoVITS 声音克隆？
+      <span>如何使用免费的<br><span class="voice-phrase">GPT-SoVITS</span> <span class="voice-phrase">声音克隆？</span></span>
     </a>
     <a href="https://vidiq.com/" class="hero-action" target="_blank" rel="noopener">
       <span class="hero-action-logo"><img src="assets/logos/vidiq-icon.png" alt=""></span>
