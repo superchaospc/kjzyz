@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>如何注册 Instagram — 跨境资源站 · kjzyz.com</title>
+<meta name="description" content="用 Gmail 或 Outlook 在 Instagram 手机 App 注册并绑定手机号，附 iPhone 和安卓下载步骤，附中国联通、移动、电信全国收码排查方法。">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://kjzyz.com/instagram-guide">
+
+
+
+<style>
+:root {
+  --accent: #0066cc;
+  --accent-hover: #0077ed;
+  --accent-tint: rgba(0, 102, 204, 0.06);
+  --accent-line: rgba(0, 102, 204, 0.18);
+  --ink: #1d1d1f;
+  --ink-soft: #424245;
+  --ink-mute: #6e6e73;
+  --ink-faint: #86868b;
+  --bg: #ffffff;
+  --bg-soft: #fbfbfd;
+  --bg-panel: #f5f5f7;
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.14);
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  --font-display: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Inter', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection { background: var(--accent); color: white; }
+a { color: inherit; text-decoration: none; }
+
+.top-bar {
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--line);
+}
+.top-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ink-mute);
+}
+.top-bar-icon { display: inline-flex; opacity: 0.7; }
+.top-bar-icon svg { width: 13px; height: 13px; }
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+nav.scrolled { border-bottom-color: var(--line); }
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.logo {
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: inline-block;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-weight: 500;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+.nav-link:hover { color: var(--accent); }
+.nav-link svg { width: 14px; height: 14px; }
+
+.hero {
+  padding: 84px 28px 40px;
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hero-logo {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 24px;
+  border-radius: 18px;
+  background: white;
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+}
+.hero-logo img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.hero-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-mute);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  margin-bottom: 18px;
+}
+.hero-sub {
+  max-width: 660px;
+  margin: 0 auto;
+  font-size: 17px;
+  color: var(--ink-mute);
+  line-height: 1.65;
+}
+
+.quick-nav {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 28px 44px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.quick-nav a {
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  background: var(--bg-soft);
+  white-space: nowrap;
+}
+.quick-nav a:hover {
+  color: var(--accent);
+  border-color: var(--accent-line);
+  background: var(--accent-tint);
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 28px 96px;
+}
+.section {
+  padding: 56px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 78px;
+}
+.section:first-child { border-top: none; }
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.section h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(28px, 4vw, 42px);
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+.section-desc {
+  max-width: 720px;
+  color: var(--ink-mute);
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+.steps {
+  display: grid;
+  gap: 0;
+}
+.step {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 18px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.step:last-child { border-bottom: none; }
+.step-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--bg-panel);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+}
+.step-body h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+.step-body p,
+.step-body li {
+  font-size: 15px;
+  color: var(--ink-soft);
+  line-height: 1.75;
+}
+.step-body ul {
+  margin-top: 8px;
+  padding-left: 18px;
+}
+.step-body strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.inline-link {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.note-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+.note {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+.note h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+.note p {
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.callout {
+  background: var(--accent-tint);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-top: 26px;
+}
+.callout-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.callout p {
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.7;
+}
+footer {
+  padding: 48px 28px 40px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+.foot-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+}
+.foot-inner .logo {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 760px) {
+  .top-bar-inner { padding: 8px 18px; font-size: 11px; justify-content: flex-start; }
+  .nav-inner { padding: 0 18px; }
+  .nav-links { gap: 10px; }
+  .nav-link span { display: none; }
+  .hero { padding: 56px 20px 30px; }
+  .quick-nav { padding: 0 20px 30px; justify-content: center; flex-wrap: wrap; }
+  main { padding: 0 20px 72px; }
+  .section { padding: 42px 0; }
+  .step { grid-template-columns: 38px 1fr; gap: 12px; }
+  .note-grid { grid-template-columns: 1fr; }
+}
+
+.guide-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 350px); align-items: start; gap: 28px; margin-top: 12px; }
+.guide-row p + p { margin-top: 12px; }
+.guide-image img { display: block; width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 12px; }
+.guide-image figcaption { color: var(--ink-mute); font-size: 13px; line-height: 1.6; margin-top: 8px; }
+.guide-image a { display: block; padding: 10px; border: 1px solid var(--line-strong); border-radius: 14px; }
+.guide-image a img { border: 0; border-radius: 0; }
+.step-body { min-width: 0; }
+@media (max-width: 760px) {
+  .guide-row { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .guide-image { width: min(100%, 430px); margin: 0 auto; }
+  .step { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; }
+  .step .guide-row { grid-column: 1 / -1; }
+  .step .small-heading { align-self: center; }
+  .step .small-heading h3 { margin-bottom: 0; }
+}
+@media (min-width: 761px) {
+  .step .guide-row { grid-column: 2; margin-top: -8px; }
+}
+.guide-image img.store-account-shot { width: auto; max-width: 100%; height: 290px; margin-inline: auto; }
+.app-entry { margin-top: 28px; }
+.guide-row{grid-template-columns:minmax(0,1fr) minmax(0,420px);align-items:center}.guide-image a{padding:4px;cursor:zoom-in}.guide-image img{border-radius:8px}.hero-sub{max-width:650px}.inline-link{text-decoration:underline;text-underline-offset:3px}.quick-nav a:focus-visible,a:focus-visible{outline:3px solid #1974c4;outline-offset:3px}q{quotes:"“" "”"}.viewer{margin:auto;border:0;border-radius:12px;padding:12px;max-width:95vw;max-height:93vh}.viewer::backdrop{background:#101a29c9}.viewer img{display:block;max-width:88vw;max-height:74vh;object-fit:contain}.viewer button{display:block;margin:0 0 10px auto;padding:7px 15px;color:var(--ink);background:#f3f5f7;border:1px solid #cad1d8;border-radius:7px;font:inherit;cursor:pointer}@media(max-width:760px){.guide-row{grid-template-columns:1fr}.guide-image{width:min(100%,560px)}}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <span class="top-bar-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    </span>
+    <span>本页仅整理账号注册与登录常见流程，请遵守平台规则与所在地法律法规</span>
+  </div>
+</div>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="/" class="logo"><span class="logo-dot"></span>跨境资源站</a>
+    <div class="nav-links">
+      <a href="setup.html" aria-label="使用教程" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span>使用教程</span>
+      </a>
+      <a href="/" aria-label="返回首页" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>返回首页</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero"><div class="hero-logo"><img src="assets/logos/instagram.png" alt="Instagram"></div><h1>如何注册 Instagram</h1><p class="hero-sub"><strong>建议使用 Instagram 手机 App 注册。</strong> 注册前，先准备一个能打开收件箱的 Gmail 或 Outlook 邮箱，用来接收确认邮件。</p><p class="hero-sub">还没有邮箱？先任选一个：<a class="inline-link" href="gmail-guide.html">注册 Gmail 邮箱</a> 或 <a class="inline-link" href="outlook-guide.html">注册 Outlook 邮箱</a>。已有邮箱就从下方的 App 下载步骤开始。</p></header>
+<nav class="quick-nav" style="position:static" aria-label="教程目录"><a href="#download">下载手机 App</a><a href="#register">手机 App 注册</a><a href="#phone">绑定手机号</a><a href="#sms">收不到短信</a><a href="#web">浏览器注册</a></nav><main>
+<section class="section" id="download"><h2>下载 Instagram 手机 App</h2><p class="section-desc">选与你手机对应的一项。已经装好 Instagram，可以直接看下方的手机注册步骤。</p><div class="steps">
+<article class="step"><span class="step-num">01</span><div class="step-body small-heading"><h3>iPhone：从 App Store 下载</h3></div><div class="guide-row"><div class="step-body"><p>在 iPhone 上打开 App Store，搜索 <strong>Instagram</strong>，或直接打开<a class="inline-link" href="https://apps.apple.com/us/app/instagram/id389801252">Instagram 美区 App Store 下载页</a>。核对开发者为 <strong>Instagram, Inc.</strong>，点「获取」或云朵图标。下载完成后点「打开」。</p><p>如果当前商店搜不到 Instagram，可以在 <strong>App Store 右上角头像</strong>里切换到自己的美区 Apple ID。还没有美区 ID？先看本站《<a class="inline-link" href="shadowrocket-apple-id.html">如何购买苹果美区 ID 和小火箭</a>》中的账号和商店登录步骤。只需切换 App Store 账号，手机设置里的 iCloud 保持原样。</p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/ios.webp" aria-label="放大图 1"><img src="assets/instagram-guide/ios.webp" width="1120" height="908" alt="在 App Store 里核对应用名和开发者，再点「获取」。" loading="lazy"></a><figcaption>图 1 · 操作示意。在 App Store 里核对应用名和开发者，再点「获取」。</figcaption></figure></div></article>
+<article class="step"><span class="step-num">02</span><div class="step-body small-heading"><h3>安卓：从 Google Play 或手机应用商店安装</h3></div><div class="guide-row"><div class="step-body"><p>有 Google Play 的手机，打开<a class="inline-link" href="https://play.google.com/store/apps/details?id=com.instagram.android">Instagram 的 Google Play 下载页</a>，核对应用名称为 <strong>Instagram</strong>，点「安装」。安装完成后点「打开」。</p><p>手机没有 Google Play，或者不知道从哪里下载？先看本站《<a class="inline-link" href="android-app-guide.html">如何在安卓手机上安装国外软件</a>》，按图装好应用商店，再搜索 <strong>Instagram</strong> 并安装。若商店显示包名，核对 <strong>com.instagram.android</strong>。</p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/android.webp" aria-label="放大图 2"><img src="assets/instagram-guide/android.webp" width="1120" height="790" alt="有 Google Play 可以直接安装；其他安卓手机可跟着站内安装教程操作。" loading="lazy"></a><figcaption>图 2 · 操作示意。有 Google Play 可以直接安装；其他安卓手机可跟着站内安装教程操作。</figcaption></figure></div></article></div></section>
+<section class="section" id="register"><h2>用手机 App 注册 Instagram</h2><p class="section-desc">建议用手机 App 注册，收完邮件就能切回同一台手机继续操作。各版本的按钮名称和资料填写顺序可能略有不同。</p><div class="steps">
+<article class="step"><span class="step-num">03</span><div class="step-body small-heading"><h3>打开 Instagram，点「创建新账户」</h3></div><div class="guide-row"><div class="step-body"><p>在欢迎页或登录页找到<strong>「创建新账户」</strong>（Create new account），有些版本写作「注册」（Sign up）。</p><p>进入联系方式页面后，选<strong>「使用邮箱注册」</strong>。如果先看到手机号输入框，找页面上的邮箱选项；如果输入框写着「手机号或邮箱」，直接填邮箱即可。</p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/app-entry.webp" aria-label="放大图 3"><img src="assets/instagram-guide/app-entry.webp" width="1120" height="762" alt="从创建新账户进入，选择使用邮箱。" loading="lazy"></a><figcaption>图 3 · 操作示意。从创建新账户进入，选择使用邮箱。</figcaption></figure></div></article>
+<article class="step"><span class="step-num">04</span><div class="step-body small-heading"><h3>输入自己的 Gmail 或 Outlook 地址</h3></div><div class="guide-row"><div class="step-body"><p>填写完整邮箱地址，包括 <strong>@gmail.com</strong>、<strong>@outlook.com</strong> 或你实际使用的邮箱后缀。核对拼写后点「下一步」（Next）。</p><p>把 Instagram 留在当前页面，打开对应邮箱的 App 或网页版查看收件箱。</p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/app-email.webp" aria-label="放大图 4"><img src="assets/instagram-guide/app-email.webp" width="1120" height="800" alt="示例框只演示邮箱格式，注册时请填自己的完整地址。" loading="lazy"></a><figcaption>图 4 · 操作示意。示例框只演示邮箱格式，注册时请填自己的完整地址。</figcaption></figure></div></article>
+<article class="step"><span class="step-num">05</span><div class="step-body small-heading"><h3>回到 Instagram，输入邮件里的确认码</h3></div><div class="guide-row"><div class="step-body"><p>在收件箱打开 Instagram 刚发来的确认邮件，把里面的验证码填回 App。若注册页提示用邮件链接确认，就按邮件中的确认按钮继续。</p><p>没收到邮件时，先核对注册页显示的收件地址，再在邮箱搜索「Instagram」并查看垃圾邮件。等 App 允许重发后再申请一次，使用最新请求对应的邮件。</p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/mail-code.webp" aria-label="放大图 5"><img src="assets/instagram-guide/mail-code.webp" width="1120" height="802" alt="从收件箱取码，再切回 Instagram 填写。" loading="lazy"></a><figcaption>图 5 · 操作示意。从收件箱取码，再切回 Instagram 填写。</figcaption></figure></div></article>
+<article class="step"><span class="step-num">06</span><div class="step-body small-heading"><h3>设置密码和用户名，完成注册</h3></div><div class="guide-row"><div class="step-body"><p>按 App 提示设置 Instagram 专用密码，填写出生日期和姓名，再选一个可用的用户名。<strong>用户名就是别人可以用 @ 搜到你的名字</strong>。如果提示已被占用，换一个再继续。</p><p>阅读条款并确认同意后，进入自己的个人主页，核对显示的 @用户名。接下来可以<strong>直接在这个 App 里绑定手机号</strong>。</p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/app-info.webp" aria-label="放大图 6"><img src="assets/instagram-guide/app-info.webp" width="1120" height="908" alt="填完账户资料并同意条款后，到个人主页核对用户名。" loading="lazy"></a><figcaption>图 6 · 操作示意。填完账户资料并同意条款后，到个人主页核对用户名。</figcaption></figure></div></article></div></section>
+<section class="section" id="phone"><h2>注册后绑定常用手机号</h2><p class="section-desc">以下以 Instagram 手机 App 为例。绑定后，找回账号时多一个可以联系到你的方式。把号码留作账号恢复用途时，从账户设置进入。</p><div class="steps">
+<article class="step"><span class="step-num">07</span><div class="step-body small-heading"><h3>从个人主页进入账户设置</h3></div><div class="guide-row"><div class="step-body"><p>用刚注册的账号登录 Instagram App，点<strong>右下角个人头像</strong>，再点<strong>右上角 ☰ 菜单</strong>。在设置页找到「账户中心」（Accounts Center）。</p><p>如果你看到「Meta 账户」（Meta Account），从这个入口继续。Meta 正在更新设置入口，不同账号显示的名称可能不同。<a class="inline-link" href="https://www.meta.com/account/">Meta 账户说明</a></p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/profile-menu.webp" aria-label="放大图 7"><img src="assets/instagram-guide/profile-menu.webp" width="1120" height="884" alt="顺序是右下角头像 → 右上角菜单 → 账户中心或 Meta 账户。" loading="lazy"></a><figcaption>图 7 · 操作示意。顺序是右下角头像 → 右上角菜单 → 账户中心或 Meta 账户。</figcaption></figure></div></article>
+<article class="step"><span class="step-num">08</span><div class="step-body small-heading"><h3>进入「联系方式」，选择添加手机号</h3></div><div class="guide-row"><div class="step-body"><p>找到<strong>「个人信息」或「个人资料和个人信息」</strong>（Personal details），打开<strong>「联系方式」</strong>（Contact info）。</p><p>点「添加新的联系方式」（Add new contact），再选<strong>「添加手机号」</strong>（Add mobile number）。如果新版设置直接列出了邮箱或电话号码，就打开相应项目添加。</p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/contact.webp" aria-label="放大图 8"><img src="assets/instagram-guide/contact.webp" width="1120" height="862" alt="在管理账号邮箱和电话的「联系方式」里添加号码。" loading="lazy"></a><figcaption>图 8 · 操作示意。在管理账号邮箱和电话的「联系方式」里添加号码。</figcaption></figure></div></article>
+<article class="step"><span class="step-num">09</span><div class="step-body small-heading"><h3>选对国家区号，输入自己的号码</h3></div><div class="guide-row"><div class="step-body"><p>使用中国大陆号码时，国家或地区选<strong>中国大陆（+86）</strong>。如果 +86 已经单独显示，号码栏只填完整的 <strong>11 位手机号</strong>。使用其他地区号码，请选对应区号。</p><p>如果页面列出多个账号，选中这次注册的 Instagram 用户名。核对短信将发往哪个号码，再点「下一步」或「发送验证码」。</p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/number.webp" aria-label="放大图 9"><img src="assets/instagram-guide/number.webp" width="1120" height="952" alt="区号与手机号分栏时，只在左侧选择一次 +86。" loading="lazy"></a><figcaption>图 9 · 操作示意。区号与手机号分栏时，只在左侧选择一次 +86。</figcaption></figure></div></article>
+<article class="step"><span class="step-num">10</span><div class="step-body small-heading"><h3>输入短信验证码，回来核对绑定结果</h3></div><div class="guide-row"><div class="step-body"><p>打开手机短信，把刚收到的验证码填回 Instagram，再点「确认」或「下一步」。回到<strong>「联系方式」</strong>，检查新增号码的尾号是否正确。保留原来的注册邮箱，之后两种联系方式都能用。</p><p>Meta 建议保持恢复联系方式有效。公开说明未把注册后立即绑手机号列为防止封号的条件。若注册过程中页面明确要求手机验证，按当时的提示完成。<a class="inline-link" href="https://about.fb.com/news/2021/07/keeping-instagram-safe-and-secure/">Instagram 账号安全说明</a></p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/confirm.webp" aria-label="放大图 10"><img src="assets/instagram-guide/confirm.webp" width="1120" height="802" alt="回到联系方式，核对手机尾号，确认添加成功。" loading="lazy"></a><figcaption>图 10 · 操作示意。回到联系方式，核对手机尾号，确认添加成功。</figcaption></figure></div></article></div></section>
+<section class="section" id="sms"><h2>收不到手机验证码怎么办？</h2><p class="section-desc">这一步只在手机验证卡住时需要。用邮箱收注册邮件的读者可以直接完成前面的邮箱步骤。</p><div class="steps">
+<article class="step"><span class="step-num">11</span><div class="step-body small-heading"><h3>先查手机号和短信拦截，再联系运营商</h3></div><div class="guide-row"><div class="step-body"><p>核对 Instagram 显示的区号和尾号，查看手机的拦截或垃圾短信。若页面有「尝试其他方式」，且列出 WhatsApp，你可以用同一号码已有的 WhatsApp 收码。页面只显示短信时，就继续排查短信。</p><p>中国大陆手机号可用本机拨全国客服热线，<strong>联通 10010、移动 10086、电信 10000</strong>。转人工后这样问：<q>请帮我查一下，这个号码的国际及港澳台短信接收功能开通了吗？如果没开，请帮我开通。</q></p><p>以客服查询结果为准。确认功能已开通后，等 Instagram 页面允许再请求一次验证码。<a class="inline-link" href="https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2025/art_874dfbd6846849edb74899c7cfb49c1a.html">工信部公布的三家运营商客服热线</a></p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/carrier.webp" aria-label="放大图 11"><img src="assets/instagram-guide/carrier.webp" width="1120" height="734" alt="三家运营商使用各自的全国客服热线，办理由号码归属地运营商确认。" loading="lazy"></a><figcaption>图 11 · 查询卡片。三家运营商使用各自的全国客服热线，办理由号码归属地运营商确认。</figcaption></figure></div></article></div></section>
+<section class="section" id="web"><h2>也可以用浏览器注册</h2><p class="section-desc">需要在电脑上注册，或暂时无法安装 App 时，可以用下面的网页入口。已经在 App 注册成功的读者可跳过这一节。</p><div class="steps">
+<article class="step"><span class="step-num">12</span><div class="step-body small-heading"><h3>在「手机号或邮箱」一栏填写邮箱</h3></div><div class="guide-row"><div class="step-body"><p>打开<a class="inline-link" href="https://www.instagram.com/accounts/emailsignup/?hl=zh-cn">Instagram 官方中文注册页</a>。看到「通过 Meta 账户开始使用 Instagram」后，在第一栏<strong>直接输入自己的完整邮箱地址</strong>。图中地址仅作示范。</p><p>Gmail、Outlook 等常用邮箱都可以尝试。先确认自己能登录这个邮箱，再继续填写。</p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/email.webp" aria-label="放大图 12"><img src="assets/instagram-guide/email.webp" width="1192" height="476" alt="第一栏同时接受手机号和邮箱，输入自己的邮箱即可。" loading="lazy"></a><figcaption>图 12 · 网页截图。第一栏同时接受手机号和邮箱，输入自己的邮箱即可。</figcaption></figure></div></article>
+<article class="step"><span class="step-num">13</span><div class="step-body small-heading"><h3>设置密码，填写生日、姓名和账号</h3></div><div class="guide-row"><div class="step-body"><p>为 Instagram 设置一个独立密码，按年、月、日选择自己的真实出生日期，再填写姓名。<strong>「账号」是别人可以用 @ 找到你的用户名</strong>，例如 <span lang="en">@river.notes</span>。</p><p>在「账号」框填用户名本身。如果提示名称已被占用，换一个再继续。记下最终使用的用户名和密码。</p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/details.webp" aria-label="放大图 13"><img src="assets/instagram-guide/details.webp" width="1192" height="928" alt="从上到下依次是密码、出生日期、姓名和账号。" loading="lazy"></a><figcaption>图 13 · 网页截图。从上到下依次是密码、出生日期、姓名和账号。</figcaption></figure></div></article>
+<article class="step"><span class="step-num">14</span><div class="step-body small-heading"><h3>检查邮箱拼写，然后点「提交」</h3></div><div class="guide-row"><div class="step-body"><p>重新看一遍邮箱地址，尤其是 <strong>@ 后面的域名</strong>。看完页面列出的条款和政策，确认同意后点下方蓝色的<strong>「提交」</strong>。</p><p>提交后，打开填写的 Gmail 或 Outlook，按页面提示用邮件中的确认码或链接验证。进入个人主页后，可在手机 App 里登录同一账号并绑定手机号。</p></div>
+<figure class="guide-image"><a href="assets/instagram-guide/terms.webp" aria-label="放大图 14"><img src="assets/instagram-guide/terms.webp" width="1192" height="428" alt="注册表单底部的蓝色按钮是「提交」。" loading="lazy"></a><figcaption>图 14 · 网页截图。注册表单底部的蓝色按钮是「提交」。</figcaption></figure></div></article></div></section></main><footer>
+  <div class="foot-inner">
+    <div class="logo"><span class="logo-dot"></span>跨境资源站</div>
+    <div>© 2026 KJZYZ.COM · ACCOUNT GUIDE</div>
+  </div>
+</footer>
+
+<dialog class="viewer" aria-label="放大配图"><button type="button" autofocus>关闭</button><img alt=""></dialog>
+<script>
+const viewer = document.querySelector('.viewer');
+for (const anchor of document.querySelectorAll('.guide-image a')) {
+  anchor.addEventListener('click', event => {
+    if (!viewer.showModal || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    const image = viewer.querySelector('img');
+    image.src = anchor.querySelector('img').src;
+    image.alt = anchor.querySelector('img').alt;
+    viewer.showModal();
+  });
+}
+viewer.querySelector('button').addEventListener('click', () => viewer.close());
+viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
+const nav = document.querySelector('#nav');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled',window.scrollY > 8), {passive:true});
+</script>
+
+</body>
+</html>

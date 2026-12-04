@@ -304,6 +304,9 @@ main {
   padding: 18px 22px;
   margin-top: 26px;
 }
+.app-first { max-width: 660px; margin-inline: auto; text-align: left; }
+.app-first p:first-child { font-size: clamp(18px, 3vw, 23px); color: var(--ink); line-height: 1.45; }
+.app-first p + p { margin-top: 6px; }
 .vpn-prep { max-width: 660px; margin-inline: auto; text-align: left; }
 .callout-label {
   font-family: var(--font-mono);
@@ -411,13 +414,16 @@ footer {
   </div>
   <div class="hero-eyebrow">ACCOUNT GUIDE</div>
   <h1>如何注册 Gmail 邮箱</h1>
-  <p class="hero-sub">Gmail 邮箱有三种注册方式：<strong>电脑浏览器、手机浏览器、手机 App</strong>。用浏览器可以直接<a class="inline-link" href="#register">按网页步骤注册</a>；想用 App，就先按下文下载，再在手机上创建账号。</p>
+  <aside class="callout app-first" aria-label="推荐注册方式">
+    <p><strong>建议用手机上的 Gmail App 注册邮箱，不要用电脑注册。</strong></p>
+    <p>已经装好 Gmail？直接看<a class="inline-link" href="#iphone">手机 App 注册步骤</a>。还没装？先看<a class="inline-link" href="#download">iPhone 和安卓下载方法</a>。</p>
+  </aside>
   <aside class="callout vpn-prep" aria-label="注册前准备">
-    <p><strong>注册前先连接 VPN。</strong> 如果你在中国大陆使用本教程，请先在要注册账号的手机或电脑上安装并开启 VPN，确认能打开 Google 登录页后再开始。还没配置好？请先看<a class="inline-link" href="/airport-guide">《如何购买和使用 VPN 机场》</a>。</p>
+    <p><strong>注册前先连接 VPN。</strong> 如果你在中国大陆使用本教程，请先在要注册账号的手机上安装并开启 VPN，确认能打开 Google 登录页后再开始。还没配置好？请先看<a class="inline-link" href="/airport-guide">《如何购买和使用 VPN 机场》</a>。</p>
   </aside>
 </header>
 
-<div class="quick-nav" aria-label="页面导航"><a href="#download">下载手机 App</a><a href="#iphone">手机 App 注册</a><a href="#register">浏览器注册</a><a href="#verification">完成验证</a><a href="#inbox">收发第一封邮件</a></div>
+<div class="quick-nav" aria-label="页面导航"><a href="#download">下载手机 App</a><a href="#iphone">手机 App 注册</a><a href="#register">手机浏览器备用步骤</a><a href="#verification">完成验证</a><a href="#inbox">收发第一封邮件</a></div>
 <main>
 <section class="section" id="download">
   <h2>下载手机 App</h2>
@@ -479,9 +485,9 @@ footer {
   </div>
 </section>
 
-<section class="section" id="register"><div class="section-label">Part 01</div><h2>用电脑或手机浏览器注册 Gmail 邮箱</h2><p class="section-desc">图中姓名、生日和地址仅供演示。注册时请填写自己的资料。</p><div class="steps">
+<section class="section" id="register"><div class="section-label">Part 01</div><h2>手机 App 无法创建账号时，用手机浏览器注册</h2><p class="section-desc">图中姓名、生日和地址仅供演示。注册时请填写自己的资料。</p><div class="steps">
 <div class="step"><span class="step-num">01</span><div class="step-body small-heading"><h3>打开 Google，点「创建账号」</h3></div><div class="guide-row"><div class="step-body">
-<p>用手机自带的浏览器或电脑浏览器，打开<a class="inline-link" href="https://accounts.google.com/signin?hl=zh-CN">Google 官方登录页</a>。第一次申请，邮箱输入框先留空，直接点图中红框里的<strong>「创建账号」</strong>。</p>
+<p>用手机自带的浏览器打开<a class="inline-link" href="https://accounts.google.com/signin?hl=zh-CN">Google 官方登录页</a>。第一次申请，邮箱输入框先留空，直接点图中红框里的<strong>「创建账号」</strong>。</p>
 <p>如果弹出用途菜单，选<strong>「个人用途」</strong>。如果已经看到「请输入您的姓名」，直接做下一步。</p>
 </div><figure class="guide-image"><a href="assets/youtube-guide/first.png" aria-label="查看大图：打开 Google，点「创建账号」"><img src="assets/youtube-guide/first.png" width="430" height="451" loading="lazy" alt="Google 登录页左下方的「创建账号」已用红框标出。"></a><figcaption>图 1 · Google 登录页左下方的「创建账号」已用红框标出。</figcaption></figure></div></div>
 <div class="step" id="account-details" style="scroll-margin-top:78px"><span class="step-num">02</span><div class="step-body small-heading"><h3>填自己的姓名</h3></div><div class="guide-row"><div class="step-body">
