@@ -379,6 +379,22 @@ footer {
 }
 .guide-image img.store-account-shot { width: auto; max-width: 100%; height: 290px; margin-inline: auto; }
 .app-entry { margin-top: 28px; }
+
+/* Step-by-step Gmail mobile guide */
+#iphone {color-scheme:light}
+#iphone > h3 {font-size:clamp(20px,3vw,26px);margin:30px 0 12px}
+.gmail-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.gmail-screen {min-width:0;display:flex;flex-direction:column;border:1px solid #dce2e8;border-radius:15px;padding:20px;background:#fff;color:#202124}
+.gmail-screen h4 {font-size:18px;line-height:1.45}
+.gmail-screen h4 span {font:600 13px ui-monospace,monospace;color:#165a96;background:#eff6fc;padding:4px 7px;border-radius:6px;vertical-align:2px}
+.gmail-screen p,.gmail-credit {font-size:15px;line-height:1.75;margin:9px 0 14px;color:#444a50}
+.gmail-figures {display:grid;gap:12px;margin-top:4px}
+.gmail-figures figure {margin:0;min-width:0}
+.gmail-figures a {display:flex;justify-content:center;align-items:center;background:white;border:1px solid #e2e6ea;border-radius:9px;padding:8px;cursor:zoom-in}
+.gmail-figures img {display:block;width:auto;max-width:100%;height:auto;max-height:335px;object-fit:contain;background:white}
+.gmail-figures figcaption {font-size:13px;color:#53606b;line-height:1.55;margin-top:5px}
+.gmail-credit {font-size:13px;margin-top:20px}
+@media(max-width:670px){.gmail-grid{grid-template-columns:minmax(0,1fr);gap:13px}.gmail-screen{padding:16px}.gmail-figures img{max-height:390px}}
 </style>
 </head>
 <body>
@@ -466,24 +482,18 @@ footer {
     </div>
   </div>
 </section>
-<section class="section" id="iphone">
-  <h2>用手机 App 注册 Gmail 邮箱</h2>
-  <div class="guide-row app-entry">
-    <div class="step-body">
-      <h3>1. 在 Gmail 里打开注册入口</h3>
-      <p>打开 Gmail。如果看到欢迎页，按提示点「登录」或「添加电子邮件地址」，在服务商列表里选「Google」。如果已经看到了收件箱，点右上角头像，选「添加其他账号」，再选「Google」。</p>
-    </div>
-    <figure class="guide-image">
-      <a href="assets/guides/gmail-iphone-entry.svg"><img src="assets/guides/gmail-iphone-entry.svg" width="380" height="310" loading="lazy" alt="登录，或点右上角头像，添加账号时选择 Google，创建账号 → 个人用途"></a>
-      <figcaption>以 iPhone 版 Gmail 为例。不同版本的按钮文字可能略有差异。</figcaption>
-    </figure>
-  </div>
-  <div class="step-body app-entry">
-    <h3>2. 填写资料，回到 App 确认账号</h3>
-    <p>进入 Google 登录页后，点「创建账号」，为自己注册时选「个人用途」。按提示填写姓名和生日，选择 Gmail 地址、设置密码，再完成页面要求的验证。可以对照下方的<a class="inline-link" href="#account-details">账号填写图解</a>。如果 App 中没有创建入口，可用手机浏览器打开<a class="inline-link" href="https://accounts.google.com/signup">Google 官方注册页</a>，注册后回 App 选择新账号。</p>
-    <p>回到 Gmail，点右上角头像确认新的 @gmail.com 地址，再打开收件箱。</p>
-  </div>
-</section>
+<section class="section" id="iphone"><h2>用手机 App 注册 Gmail 邮箱</h2>
+<p class="section-desc">先打开手机上的 Gmail，看屏幕上是欢迎页还是收件箱，按对应入口开始。两种入口接下来都会打开 Google 的账号页面。点任意一张图可放大。</p><h3>从你当前看到的画面开始</h3><div class="gmail-grid"><article class="gmail-screen"><h4><span>A</span> 首次打开，点「登录」</h4><p>在 Gmail 欢迎页底部点<strong>「登录」（Sign in）</strong>。如果你的版本直接显示「添加电子邮件地址」，点它后继续看下方的「选择 Google」。</p><div class="gmail-figures"><figure><a href="assets/gmail-app/welcome.webp" aria-label="放大图片"><img src="assets/gmail-app/welcome.webp" width="370" height="658" loading="lazy" alt="iPhone 旧版浅色截图。底部红圈标出 Sign in。"></a><figcaption>iPhone 旧版浅色截图。底部红圈标出 Sign in。</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>B</span> 已在用 Gmail，从头像添加账号</h4><p>在收件箱顶部搜索栏的右侧点<strong>圆形头像</strong>。在弹出菜单选<strong>「添加其他账号」（Add another account）</strong>。</p><div class="gmail-figures"><figure><a href="assets/gmail-app/profile.webp" aria-label="放大图片"><img src="assets/gmail-app/profile.webp" width="432" height="133" loading="lazy" alt="① 点搜索栏最右端的头像，图中已圈出。"></a><figcaption>① 点搜索栏最右端的头像，图中已圈出。</figcaption></figure><figure><a href="assets/gmail-app/add-account.webp" aria-label="放大图片"><img src="assets/gmail-app/add-account.webp" width="415" height="248" loading="lazy" alt="② 在账号菜单里找 Add another account 这一行。"></a><figcaption>② 在账号菜单里找 Add another account 这一行。</figcaption></figure></div></article>
+</div><h3>创建个人 Gmail 账号</h3><div class="gmail-grid"><article class="gmail-screen"><h4><span>01</span> 选择 Google</h4><p>在「添加账号」或「设置电子邮件」页面，点带彩色 <strong>G</strong> 的 <strong>Google</strong>。iPhone 如果询问是否允许 Gmail 使用 google.com 登录，点「继续」。</p><div class="gmail-figures"><figure><a href="assets/gmail-app/provider.webp" aria-label="放大图片"><img src="assets/gmail-app/provider.webp" width="359" height="359" loading="lazy" alt="红箭头指向服务商列表里的 Google。"></a><figcaption>红箭头指向服务商列表里的 Google。</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>02</span> 在登录页点「创建账号」</h4><p>看到「邮箱或电话号码」输入框时，先留空，点<strong>「创建账号」</strong>。若弹出用途菜单，选「个人用途」。若直接出现姓名栏，就继续下一步。</p><div class="gmail-figures"><figure><a href="assets/gmail-app/create.webp" aria-label="放大图片"><img src="assets/gmail-app/create.webp" width="850" height="913" loading="lazy" alt="创建入口在左下方，右边蓝色按钮用于继续登录。"></a><figcaption>创建入口在左下方，右边蓝色按钮用于继续登录。</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>03</span> 填写姓名</h4><p>按框上的「姓氏」和「名字」填写自己的资料，标有「选填」的栏可留空。填好后点<strong>「下一步」</strong>。</p><div class="gmail-figures"><figure><a href="assets/gmail-app/name.webp" aria-label="放大图片"><img src="assets/gmail-app/name.webp" width="850" height="1018" loading="lazy" alt="姓名分两栏，此时还没有选择邮箱地址。"></a><figcaption>姓名分两栏，此时还没有选择邮箱地址。</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>04</span> 填写生日与性别</h4><p>按屏幕上的年、月、日标签填写自己的真实生日。点开「性别」选择合适选项，再点「下一步」。不同语言的年月日顺序可能不同。</p><div class="gmail-figures"><figure><a href="assets/gmail-app/birthday.webp" aria-label="放大图片"><img src="assets/gmail-app/birthday.webp" width="850" height="1064" loading="lazy" alt="月份和性别可以点开选择，图中的日期仅作演示。"></a><figcaption>月份和性别可以点开选择，图中的日期仅作演示。</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>05</span> 选择或输入 Gmail 地址</h4><p>若看到推荐地址，点选一个，或选「创建您自己的 Gmail 邮箱」。如果直接出现「用户名」框，输入自己想用的名字。框右侧已有 <strong>@gmail.com</strong> 时，只填前半段。提示已被使用就换一个。</p><div class="gmail-figures"><figure><a href="assets/gmail-app/address.webp" aria-label="放大图片"><img src="assets/gmail-app/address.webp" width="850" height="1077" loading="lazy" alt="记下最终选定的完整地址，包括 @gmail.com。"></a><figcaption>记下最终选定的完整地址，包括 @gmail.com。</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>06</span> 设置密码并确认</h4><p>在「密码」中输入一个专用于这个账号的密码，在「确认」里再输入一次。两栏一致后点「下一步」，把地址和密码保存在自己的密码管理器中。</p><div class="gmail-figures"><figure><a href="assets/gmail-app/password.webp" aria-label="放大图片"><img src="assets/gmail-app/password.webp" width="850" height="1151" loading="lazy" alt="下面的「确认」栏要重复上面的密码。"></a><figcaption>下面的「确认」栏要重复上面的密码。</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>07</span> 按 Google 实际提供的方式验证</h4><p>如果页面要求用短信验证，核对区号和手机号后请求验证码，打开短信，再把收到的数字填回 Google。看到其他验证方式时按当页提示完成；直接进入下一页就继续。核对账号信息，阅读条款，同意后点确认。</p><div class="gmail-figures"><figure><a href="assets/gmail-app/verify.webp" aria-label="放大图片"><img src="assets/gmail-app/verify.webp" width="960" height="764" loading="lazy" alt="短信操作示意。123456 是示例，注册时请填自己的验证码。"></a><figcaption>短信操作示意。123456 是示例，注册时请填自己的验证码。</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>08</span> 回到 Gmail，确认进入新收件箱</h4><p>回到 Gmail，点右上角头像，核对当前选中的完整地址。若列表里还没有新邮箱，用「添加其他账号 → Google」登录刚创建的地址。点<strong>「写邮件」或铅笔图标</strong>，给自己的另一个邮箱发一封测试邮件，再从那边回复。</p><div class="gmail-figures"><figure><a href="assets/gmail-app/inbox.webp" aria-label="放大图片"><img src="assets/gmail-app/inbox.webp" width="430" height="854" loading="lazy" alt="Gmail 官方收件箱示意。上方头像可切换账号，右下角铅笔可写信。"></a><figcaption>Gmail 官方收件箱示意。上方头像可切换账号，右下角铅笔可写信。</figcaption></figure></div></article>
+</div><p class="gmail-credit">配图来源：欢迎页与服务商列表选自<a class="inline-link" href="https://it.sonoma.edu/kb/email-calendar/gmail-setup-ios">索诺马州立大学 Gmail iOS 指南</a>。头像、账号菜单及收件箱取自<a class="inline-link" href="https://support.google.com/mail/answer/6078445?co=GENIE.Platform%3DiOS&amp;hl=zh-Hans">Google 官方 Gmail 操作演示</a>。创建账号至设置密码部分为 Google 注册页的手机尺寸截图。</p></section>
 
 <section class="section" id="register"><div class="section-label">Part 01</div><h2>手机 App 无法创建账号时，用手机浏览器注册</h2><p class="section-desc">图中姓名、生日和地址仅供演示。注册时请填写自己的资料。</p><div class="steps">
 <div class="step"><span class="step-num">01</span><div class="step-body small-heading"><h3>打开 Google，点「创建账号」</h3></div><div class="guide-row"><div class="step-body">
