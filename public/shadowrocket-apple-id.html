@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>如何购买苹果美区id和小火箭 · 跨境资源站</title>
-<meta name="description" content="对照商品页和 iPhone 截图，选购已购 Shadowrocket 的美区账号，只切换 App Store 登录，并从已购项目下载小火箭。">
+<meta name="description" content="对照商品页和 iPhone 截图，选购已购 Shadowrocket 的美区账号，只切换 App Store 登录，下载小火箭，再购买 VPN 机场套餐，通过订阅链接或二维码导入线路并连接。">
 <link rel="canonical" href="https://kjzyz.com/shadowrocket-apple-id">
 <style>
   :root { color-scheme: light; --ink: #1d1d1f; --muted: #50545a; --blue: #0066cc; --rule: #dce2e8; }
@@ -36,6 +36,10 @@
     li { padding-left: 0; }
     h2 { padding-left: 36px; }
   }
+  .provider-links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
+  .provider-links a { padding: 9px 4px; border: 1px solid var(--rule); border-radius: 8px; text-align: center; font-size: 16px; font-weight: 600; }
+  .provider-links a:hover, .provider-links a:focus-visible { background: #f2f7fc; }
+  @media (max-width: 680px) { .provider-links { grid-template-columns: repeat(2, 1fr); } }
   .photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   figure { max-width: 430px; }
   .photos figure { margin-bottom: 0; }
@@ -55,6 +59,7 @@
     <p><strong>即使你运营的是日本、迪拜（阿联酋）或其他地区的 TikTok，也可以用美区 Apple ID 下载 TikTok，无需专门购买当地的 Apple ID。</strong>这里用到 Apple ID 的地方是 iPhone 上的 App Store，下载后照常登录你要运营的 TikTok 账号。</p>
     <p><strong>为什么要买带小火箭的美区 Apple ID？</strong></p>
     <p>想在 iPhone 上装 TikTok 和小火箭（Shadowrocket），可以用美区 Apple ID 登录美区 App Store。TikTok 可以免费下载，小火箭则需要付费。如果你正准备买美区 ID，一开始就选「已购 Shadowrocket」的账号更省事：登录后，TikTok 点「获取」，小火箭点云朵下载，省去了单独为小火箭付款的步骤。</p>
+    <aside><strong>小火箭装好了，怎么没有节点？</strong>「已购 Shadowrocket」只包含 App，不含 VPN 线路。还没有线路，可以先<a href="#airport">购买 VPN 机场套餐</a>。已经有订阅，直接看<a href="#import">怎么导入小火箭</a>。</aside>
   </header>
   <ol role="list">
     <li>
@@ -104,8 +109,39 @@
       </figure>
       <p><strong>如果看到的是价格，先别点付款。</strong> 回到商店头像，核对登录的账号，再依次点「App 和购买记录」→「你的 App」，搜索 Shadowrocket。如果找不到，让商家凭订单核实已购记录。以后重装或更新时也可能需要这个账号，请保管好登录资料。<a href="https://support.apple.com/zh-cn/102417">Apple 重新下载指南</a></p>
     </li>
+    <li id="airport">
+      <h2>购买 VPN 机场套餐</h2>
+      <p>提供线路的服务商通常叫「机场」。<strong>已经买过套餐？</strong>直接<a href="#import">导入已有订阅</a>，不用重复购买。</p>
+      <p>还没有线路，点下面任意一家机场的名称注册账号。进入「套餐」或「购买服务」，确认支持小火箭，再按需要的地区、流量和有效期选购套餐。</p>
+      <div class="provider-links">
+        <a href="https://red.bnaffred.com/#/register?code=lz4hDF8t" target="_blank" rel="sponsored noopener">Bitz Net</a>
+        <a href="https://invite.dginv.click/#/register?code=hDsj8QMu" target="_blank" rel="sponsored noopener">狗狗加速</a>
+        <a href="https://www.sibker.com/register?invite_code=NcJjAMaC" target="_blank" rel="sponsored noopener">白月光</a>
+        <a href="https://kitty.fo/register?invite=KST8PI05" target="_blank" rel="sponsored noopener">Kitty Network</a>
+        <a href="https://love3.p6m6.com/#/register?code=GurRQiUN" target="_blank" rel="sponsored noopener">宝可梦</a>
+        <a href="https://www.ykkk.best/#/register?code=xUcraJZv" target="_blank" rel="sponsored noopener">YKKCLOUD</a>
+        <a href="https://tagss.pro/#/auth/ZPks0lvc" target="_blank" rel="sponsored noopener">TAG</a>
+      </div>
+      <aside class="airport-notice" aria-label="VPN 机场免责声明"><strong class="notice-title">VPN 机场免责声明</strong>以上机场均由第三方独立运营。本站仅提供信息和链接，<strong>不参与销售或售后，也不保证线路速度、稳定性或持续可用性</strong>。如有付款、套餐、线路或退款问题，请<strong>直接联系对应机场客服</strong>。请遵守所在地法律法规，仅用于合法用途。</aside>
+      <p>付款后回到机场的个人中心，看到套餐已生效，再按下一步导入。需要查看完整流程，可以参考<a href="/airport-guide">《如何购买和使用 VPN 机场》</a>。</p>
+    </li>
+    <li id="import">
+      <h2>把机场订阅导入小火箭</h2>
+      <p>登录机场网站，打开「我的订阅」或「一键订阅」，选择 <strong>Shadowrocket（小火箭）</strong>。下面三种方式任选一种。</p>
+      <h3>一键导入</h3>
+      <p>用 iPhone 打开订阅页，点「导入到 Shadowrocket」。系统询问是否打开小火箭时，点「打开」，按提示确认导入。</p>
+      <h3>没有一键导入按钮？复制订阅链接</h3>
+      <p>在机场后台点「复制订阅链接」。打开小火箭首页，点右上角的<strong>「＋」</strong>，把「类型」改成 <strong>Subscribe（订阅）</strong>，将完整链接粘贴到 <strong>URL</strong> 一栏，点右上角「完成」保存。</p>
+      <h3>电脑上有订阅二维码？用手机扫码</h3>
+      <p>在电脑上打开机场提供的订阅二维码。点小火箭首页左上角的扫码图标，对准二维码，按提示导入。</p>
+      <aside>订阅链接和二维码相当于你的线路凭证。请勿转发，发截图时记得遮住。</aside>
+    </li>
+    <li>
+      <h2>选一个节点，打开连接</h2>
+      <p>回到小火箭首页，看到节点列表就说明导入成功。点选一个所需地区的节点，打开顶部的连接开关。首次连接时，按 iPhone 提示允许添加 VPN 配置，再用 Safari 打开网页测试。</p>
+      <p><strong>列表还是空的？</strong>先确认套餐已生效，检查复制的是小火箭订阅链接，别把机场登录页的网址粘进去。回到小火箭更新订阅，再展开订阅分组查看节点。</p>
+    </li>
   </ol>
-  <aside>装好后列表为空是正常的。账号包含的是小火箭 App，连接时还需要自己的节点或订阅。已有线路可接着看<a href="airport-guide.html">如何导入线路</a>。</aside>
 </article></main>
 </body>
 </html>

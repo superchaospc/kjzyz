@@ -78,7 +78,7 @@ npx wrangler pages dev public
 ## 内容维护约定
 
 - 首页资源卡片及其排序在 `public/assets/js/home.js` 中维护；首页教程入口在 `public/index.html` 中维护。
-- 修改机场名单时，同步更新 `airport-guide.html`、`tiktok-guide.html` 和 `tiktok-iphone-setup.html`；保留完整注册参数和邀请码，更新数量文案，免责声明放在链接下方。
+- 修改机场名单时，同步更新 `airport-guide.html`、`shadowrocket-apple-id.html`、`tiktok-guide.html` 和 `tiktok-iphone-setup.html`；保留完整注册参数和邀请码，更新数量文案，免责声明放在链接下方。
 - 美区 Apple ID 购买入口统一链接到果卡（ReeGifts）、外区 ID 账号商城和国外 ID 的首页。说明框按现有页面位置维护，不向首页或普通 App 下载步骤重复添加。
 - 自制图标与官方标识应明确区分；不要添加未经核实的价格、节点数量、稳定性或效果保证。
 - 修改首页脚本后，同步更新 `index.html` 中 `home.js` 的版本参数。修改教程后，同步更新 `sitemap.xml` 的修改日期；新增页面还需补齐首页入口和站点地图。
