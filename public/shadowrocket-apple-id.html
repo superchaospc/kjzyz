@@ -26,6 +26,10 @@
   h2 { margin-bottom: 8px; font-size: clamp(21px, 3vw, 26px); line-height: 1.5; }
   li p { color: #35383c; }
   li p + p { margin-top: 9px; }
+  .scan-tip { margin: 8px 0 12px; padding: 10px 14px; border-left: 4px solid var(--blue); background: #f2f7fc; }
+  .scan-tip strong { color: var(--blue); }
+  .scan-tip strong:first-child { display: block; }
+  .scan-tip span { white-space: nowrap; }
   figure { margin: 18px 0; }
   img { width: 100%; height: auto; display: block; border-radius: 12px; }
   figcaption { margin-top: 6px; font-size: 14px; color: var(--muted); }
@@ -133,7 +137,8 @@
       <h3>没有一键导入按钮？复制订阅链接</h3>
       <p>在机场后台点「复制订阅链接」。打开小火箭首页，点右上角的<strong>「＋」</strong>，把「类型」改成 <strong>Subscribe（订阅）</strong>，将完整链接粘贴到 <strong>URL</strong> 一栏，点右上角「完成」保存。</p>
       <h3>电脑上有订阅二维码？用手机扫码</h3>
-      <p>在电脑上打开机场提供的订阅二维码。点小火箭首页左上角的扫码图标，对准二维码，按提示导入。</p>
+      <p class="scan-tip"><strong>第一次打开小火箭扫码，<span>弹窗都要确认</span></strong>请求使用相机时，点<strong>「允许」</strong>。<br>询问是否导入订阅时，点<strong>「是」</strong>。</p>
+      <p>在电脑上打开机场提供的订阅二维码。用 iPhone 打开小火箭，点首页左上角的扫码图标，对准电脑上的二维码，确认导入。</p>
       <aside>订阅链接和二维码相当于你的线路凭证。请勿转发，发截图时记得遮住。</aside>
     </li>
     <li>
